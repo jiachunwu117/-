@@ -1,20 +1,185 @@
-# 在上面的基础上添加
-# 环境变量
+# ============================================
+# Python 编译文件
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyd
+
+# ============================================
+# 虚拟环境
+# ============================================
+venv/
+env/
+ENV/
+.venv
+.env
+virtualenv/
+pyvenv.cfg
+
+# ============================================
+# IDE 和编辑器配置
+# ============================================
+# VS Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# 操作系统文件
+# ============================================
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+ehthumbs.db
+*.tmp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+*.localized
+
+# Linux
+.directory
+*~
+
+# ============================================
+# 日志和数据库
+# ============================================
+*.log
+*.sqlite
+*.db
+*.sqlite3
+*.db-journal
+
+# ============================================
+# 打包和分发文件
+# ============================================
+# PyInstaller
+*.spec
+dist/
+build/
+*.exe
+*.msi
+
+# Python 打包
+*.egg-info/
+*.egg
+MANIFEST
+.eggs/
+pip-wheel-metadata/
+share/python-wheels/
+
+# ============================================
+# 测试和覆盖率
+# ============================================
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+*.cover
+*.py,cover
+coverage.xml
+*.pytest_cache
+
+# ============================================
+# 项目特定文件
+# ============================================
+# 音乐播放器用户数据
+music_library.json
+playlist.json
+user_settings.json
+playlist_history.json
+
+# 临时音频文件
+*.mp3.tmp
+*.wav.tmp
+temp_audio/
+cache_audio/
+
+# 配置文件（如果包含敏感信息）
+config.ini
+config.local.ini
+*.secret
+
+# 截图和媒体（保留示例，忽略用户截图）
+screenshot.png
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+!assets/icon.png
+
+# 依赖管理文件（根据你的工具选择）
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# ============================================
+# 其他常见文件
+# ============================================
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 备份文件
+*.bak
+*.backup
+*.old
+*.orig
+
+# 环境变量文件
 .env
 .env.local
 .env.*.local
 
-# 测试
-.pytest_cache/
-.coverage
-htmlcov/
-
-# 类型检查
-.mypy_cache/
-.ruff_cache/
-
-# 工具配置
-*.code-workspace
-.vscode/launch.json
-.vscode/settings.json
-.idea/workspace.xml
+# ============================================
+# Docker 文件
+# ============================================
+*.pid
+docker-compose.override.yml
